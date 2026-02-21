@@ -1,0 +1,2 @@
+# Patched-by-ApkNebulix
+ApkNebulix
